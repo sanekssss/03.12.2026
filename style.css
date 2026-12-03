@@ -1,0 +1,60 @@
+.card {
+    width: 320px;
+    position: relative;
+
+    }
+    .badge {
+position: absolute;
+top: 10px;
+right: 10px;
+    }
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+
+}
+.feature-item {
+  width: 300px;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --primary:#7c3aed;
+    --dark: #0f172a;
+    --light: #f8fafc;
+}
+.body {
+font-family: 'Segoe UI';
+background-color: coral;
+line-height: 1.6;
+}
+.container {
+    max-width: 1200px;
+    margin:0 auto;
+    padding: 0 20px;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.portfolio-grid{
+    display: grid;
+    grid-template-columns: repeat(auto);
+    gap: 24px;
+}
+.card{
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
+    transition: transform 0,2s;
+}
+.card:hover{
+    transform: translateY(-4px);
+}
